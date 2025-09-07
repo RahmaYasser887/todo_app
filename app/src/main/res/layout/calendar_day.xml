@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="60dp"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="4dp"
+    android:paddingVertical="12dp"
+    android:paddingHorizontal="4dp"
+    android:backgroundTint="@color/white"
+    android:background="@drawable/rounded_blue_bg"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        tools:text="Monday"
+        android:maxLength="3"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/calendar_day_text"
+        android:id="@+id/calendar_day_name"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        tools:text="22"
+        app:layout_constraintTop_toBottomOf="@id/calendar_day_name"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:id="@+id/calendar_day_text"
+        android:gravity="center"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

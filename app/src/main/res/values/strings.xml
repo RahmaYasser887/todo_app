@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TodoApp</string>
+    <string name="add_new_task">Add New Task</string>
+    <string name="description">Description</string>
+    <string name="enter_your_task">enter your task</string>
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time</string>
+    <string name="this_is_title">This is title</string>
+    <string name="task_details">Task details</string>
+    <string name="select_time_edit">Select Time</string>
+    <string name="select_date_edit">Select Date</string>
+</resources>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@color/light_green"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+<androidx.cardview.widget.CardView
+    android:layout_width="match_parent"
+    app:contentPadding="8dp"
+    app:cardCornerRadius="10dp"
+    android:layout_height="match_parent">
+   <LinearLayout
+       android:layout_width="match_parent"
+       android:orientation="vertical"
+       android:layout_height="wrap_content">
+       <TextView
+           android:layout_width="wrap_content"
+           android:text="Edit Task"
+           android:layout_gravity="center"
+           android:textColor="@color/black"
+           android:layout_marginTop="10dp"
+           android:textSize="20sp"
+           android:layout_height="wrap_content"/>
+       <EditText
+           android:layout_width="match_parent"
+           android:id="@+id/title"
+           android:hint="@string/this_is_title"
+           android:textColorHint="@color/black"
+           android:layout_height="wrap_content"/>
+
+       <EditText
+           android:layout_width="match_parent"
+           android:id="@+id/description"
+           android:hint="@string/task_details"
+           android:layout_marginTop="8dp"
+           android:maxLines="5"
+           android:minLines="3"
+           android:gravity="start"
+           android:textColorHint="@color/black"
+           android:layout_height="wrap_content"/>
+       <TextView
+           android:layout_width="match_parent"
+           android:layout_marginTop="8dp"
+           android:textSize="20sp"
+           android:textStyle="bold"
+           android:text="@string/select_date_edit"
+           android:layout_height="wrap_content"/>
+
+
+       <TextView
+           android:layout_width="match_parent"
+           android:layout_marginTop="16dp"
+           tools:text="26-6-2021"
+           android:textSize="18sp"
+           android:gravity="center"
+           android:id="@+id/selectDate"
+           android:textColor="@color/black"
+           android:layout_height="wrap_content"/>
+       <TextView
+           android:layout_width="match_parent"
+           android:layout_marginTop="28dp"
+           android:textSize="20sp"
+           android:textStyle="bold"
+           android:text="@string/select_time_edit"
+           android:layout_height="wrap_content"/>
+
+       <TextView
+           android:layout_width="match_parent"
+           android:layout_marginTop="16dp"
+           tools:text="8:20"
+           android:id="@+id/selectTime"
+           android:textSize="18sp"
+           android:gravity="center"
+           android:textColor="@color/black"
+           android:layout_height="wrap_content"/>
+       <com.google.android.material.button.MaterialButton
+           android:layout_width="match_parent"
+           android:text="Save Changes"
+           android:id="@+id/save"
+           android:layout_marginTop="34dp"
+           android:layout_height="wrap_content"/>
+   </LinearLayout>
+</androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>
